@@ -1,48 +1,37 @@
-# E-commerce Sales & Profit Analysis
+** Ecommarce Sales Analysis Project**
 
-Where does a retail business make and lose money? Analysis of the Superstore sales dataset with Python (Pandas, Plotly).
+**Overview**
 
-## Business question
-Which categories, sub-categories and customer segments drive sales and profit, and where are margins weak?
+This project focuses on analyzing sales and profit data to uncover insights and trends across various dimensions such as time, category, and customer segments. 
+The goal is to assist businesses in understanding their sales performance, identifying profitable areas, and making data-driven decisions for improvement.
 
-## Data
-Superstore sample dataset: **9,994 orders x 21 columns** (order and ship dates, ship mode, customer segment, region, category, sub-category, sales, quantity, discount, profit).
+**Key Features**
+**Data Preprocessing:** The dataset was cleaned and transformed, handling missing values and ensuring data 
+consistency.
 
-## Method
-1. Loaded and cleaned the data, converted dates and added date-based columns.
-2. Aggregated sales and profit by month, category, sub-category, customer segment and region.
-3. Visualised with line, bar and donut charts and a sales-to-profit ratio per segment.
+**Sales Analysis:**  Visualized sales performance by month, category, and sub-category using various charts (line, pie, and bar).
 
-## Key findings
-- Total sales **$2.30M**, total profit **$286K**, overall margin **12.5%**.
-- **Furniture** has only a **2.5%** margin (sales $742K, profit $18K) versus about **17%** for Technology and Office Supplies.
-- Loss-making sub-categories: **Tables** (about -$17.7K), **Bookcases** (about -$3.5K) and **Supplies** (about -$1.2K).
-- Segment margins: Home Office 14.0%, Corporate 13.0%, Consumer 11.5%.
-- Region margins: West 14.9% (highest), East 13.5%, South 11.9%, **Central 7.9%** (lowest).
-- Sales peak in September, November and December and are lowest in January-February.
+**Profit Analysis:**  Analyzed profit trends similar to the sales analysis and identified areas of high or low profit.
 
-## Recommendations
-- Review discounting and pricing on Tables and Bookcases, the main source of Furniture losses.
-- Investigate why the Central region earns about half the margin of the West.
-- Plan inventory and marketing around the September and November-December peaks.
+**Customer Segment Insights:** Compared sales and profit across different customer segments and calculated the Sales to Profit Ratio for each segment.
 
-## Charts
-![Monthly sales](images/monthly_sales.png)
+**Project Steps**
+ 
+**Data Loading & Preprocessing:**
 
-## Repository structure
-```
-├── data/        # superstore_sales.csv
-├── notebooks/   # ecommerce_sales_analysis.ipynb
-├── images/      # chart screenshots
-├── requirements.txt
-└── README.md
-```
+Loaded the sales dataset and performed necessary cleaning steps.
+Processed data by grouping and aggregating based on Month, Category, Sub-Category, and Segment.
 
-## How to run
-```
-pip install -r requirements.txt
-jupyter notebook notebooks/ecommerce_sales_analysis.ipynb
-```
+**Sales and Profit Trend Analysis:**
 
-## Tools
-Python, Pandas, Plotly
+Created visualizations for monthly sales and profit trends using line charts.
+Analyzed the sales and profit breakdown by category and sub-category using pie and bar charts.
+
+**Sales-to-Profit Efficiency:**
+
+Calculated the Sales to Profit Ratio to assess how efficiently sales generate profit across different segments.
+
+**Visualization & Insights:**
+
+Generated interactive visualizations using Plotly to make the data more accessible and insightful.
+Focused on identifying key profitable segments and months, as well as any anomalies in performance.
